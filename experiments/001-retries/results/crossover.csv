@@ -1,0 +1,37 @@
+agent,quota_from,rank_by,long_slots,hits,long_hits,no_prior_hits,available_no_prior_hits
+Gemini 3 Pro,shortest,shortest,7.1788,4.5018333,1.0818333,0.2719,1.0853667
+Gemini 3 Pro,shortest,recent4,7.1788,6.1334667,2.7134667,0.2558667,1.0853667
+Gemini 3 Pro,recent4,shortest,12.2826,4.9212,2.0848,0.2452333,1.0853667
+Gemini 3 Pro,recent4,recent4,12.2826,6.2042667,3.0068667,0.1257667,1.0853667
+GPT-5.1-Codex-Max (Inspect),shortest,shortest,6.6361,3.9826,0.35412,0.00222,0.80244
+GPT-5.1-Codex-Max (Inspect),shortest,recent4,6.6361,5.9595,2.33102,0.00166,0.80244
+GPT-5.1-Codex-Max (Inspect),recent4,shortest,11.4906,4.74336,1.38148,0.14888,0.80244
+GPT-5.1-Codex-Max (Inspect),recent4,recent4,11.4906,6.54346,2.9169,0.05212,0.80244
+Claude Opus 4.5 (Inspect),shortest,shortest,6.1763,2.14054,0.3864333,0.2313333,0.7489667
+Claude Opus 4.5 (Inspect),shortest,recent4,6.1763,3.50204,1.7479333,0.0,0.7489667
+Claude Opus 4.5 (Inspect),recent4,shortest,11.0347,2.7438067,1.2396667,0.2498667,0.7489667
+Claude Opus 4.5 (Inspect),recent4,recent4,11.0347,4.03964,2.2884,0.0238333,0.7489667
+GPT-5.2,shortest,shortest,8.8729,2.9795476,0.0519667,0.0,0.0
+GPT-5.2,shortest,recent4,8.8729,4.4774476,1.5498667,0.0,0.0
+GPT-5.2,recent4,shortest,13.3126,2.7898429,0.4334667,0.0,0.0
+GPT-5.2,recent4,recent4,13.3126,4.9034143,1.9758333,0.0,0.0
+Claude Opus 4.6 (Inspect),shortest,shortest,8.1742,3.7569633,0.69898,0.1810233,0.9852267
+Claude Opus 4.6 (Inspect),shortest,recent4,8.1742,5.0684476,2.0104643,0.1835733,0.9852267
+Claude Opus 4.6 (Inspect),recent4,shortest,11.8897,3.7035276,1.4432243,0.1379533,0.9852267
+Claude Opus 4.6 (Inspect),recent4,recent4,11.8897,5.1138343,2.166971,0.22652,0.9852267
+GPT-5.3-Codex,shortest,shortest,8.0852,4.0976571,1.0234857,0.0,0.2146857
+GPT-5.3-Codex,shortest,recent4,8.0852,5.75264,2.6784686,5.71e-05,0.2146857
+GPT-5.3-Codex,recent4,shortest,13.1091,3.7900171,1.8038314,0.0,0.2146857
+GPT-5.3-Codex,recent4,recent4,13.1091,6.10692,3.1207343,0.0079429,0.2146857
+Gemini 3.1 Pro,shortest,shortest,11.1354,3.7437267,1.8201067,0.26808,0.89642
+Gemini 3.1 Pro,shortest,recent4,11.1354,5.5643267,3.6407067,0.17242,0.89642
+Gemini 3.1 Pro,recent4,shortest,14.2212,4.36356,2.44718,0.3698,0.89642
+Gemini 3.1 Pro,recent4,recent4,14.2212,5.7918533,4.0235333,0.06138,0.89642
+GPT-5.4,shortest,shortest,9.1412,4.77462,1.3918,0.0,0.0
+GPT-5.4,shortest,recent4,9.1412,6.03802,2.6552,0.0,0.0
+GPT-5.4,recent4,shortest,13.2126,4.92588,1.98736,0.0,0.0
+GPT-5.4,recent4,recent4,13.2126,6.4182,3.0631,0.0,0.0
+Claude Mythos Preview (early),shortest,shortest,13.8858,4.2065533,2.6756,0.0,0.0
+Claude Mythos Preview (early),shortest,recent4,13.8858,4.6021733,3.07122,0.0,0.0
+Claude Mythos Preview (early),recent4,shortest,14.6397,4.3287,2.80348,0.0,0.0
+Claude Mythos Preview (early),recent4,recent4,14.6397,4.6022733,3.07132,0.0,0.0

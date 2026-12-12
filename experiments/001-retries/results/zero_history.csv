@@ -1,0 +1,28 @@
+agent,policy,zero_tasks,available_zero_hits,zero_slots,zero_hits,hits
+Gemini 3 Pro,random,34,1.0833333,13.3096,0.447,2.9413667
+Gemini 3 Pro,recent4,34,1.0833333,3.7007,0.1264333,6.2350267
+Gemini 3 Pro,reserve_zero,34,1.0833333,5.3406,0.1817333,6.1624933
+GPT-5.1-Codex-Max (Inspect),random,30,0.8,12.2501,0.33414,3.03734
+GPT-5.1-Codex-Max (Inspect),recent4,30,0.8,1.8858,0.05154,6.50686
+GPT-5.1-Codex-Max (Inspect),reserve_zero,30,0.8,5.0571,0.13864,6.2645
+Claude Opus 4.5 (Inspect),random,26,0.75,11.1905,0.3308,2.1272933
+Claude Opus 4.5 (Inspect),recent4,26,0.75,0.7741,0.0225667,4.0516733
+Claude Opus 4.5 (Inspect),reserve_zero,26,0.75,5.0008,0.1468333,3.6671067
+GPT-5.2,random,23,0.0,11.1255,0.0,2.444281
+GPT-5.2,recent4,23,0.0,2.4811,0.0,4.9159905
+GPT-5.2,reserve_zero,23,0.0,5.0627,0.0,4.5546571
+Claude Opus 4.6 (Inspect),random,22,0.9857143,11.6225,0.5395367,3.2365767
+Claude Opus 4.6 (Inspect),recent4,22,0.9857143,4.8544,0.22242,5.15772
+Claude Opus 4.6 (Inspect),reserve_zero,22,0.9857143,5.7156,0.2627933,5.0736533
+GPT-5.3-Codex,random,22,0.2142857,10.3834,0.1011429,3.1271057
+GPT-5.3-Codex,recent4,22,0.2142857,0.8004,0.0081714,6.0928943
+GPT-5.3-Codex,reserve_zero,22,0.2142857,5.0077,0.0495429,5.5909086
+Gemini 3.1 Pro,random,19,0.9,9.412,0.49238,3.58106
+Gemini 3.1 Pro,recent4,19,0.9,1.1892,0.06116,5.74524
+Gemini 3.1 Pro,reserve_zero,19,0.9,5.0144,0.25586,5.49514
+GPT-5.4,random,15,0.0,7.253,0.0,3.2979
+GPT-5.4,recent4,15,0.0,0.0013,0.0,6.40036
+GPT-5.4,reserve_zero,15,0.0,5.0,0.0,5.69528
+Claude Mythos Preview (early),random,15,0.0,11.9549,0.0,3.8181933
+Claude Mythos Preview (early),recent4,15,0.0,10.4105,0.0,4.6097667
+Claude Mythos Preview (early),reserve_zero,15,0.0,10.4132,0.0,4.6093467
