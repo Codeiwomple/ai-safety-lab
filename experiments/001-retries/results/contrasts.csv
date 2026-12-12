@@ -1,0 +1,17 @@
+policy,baseline,metric,difference,mc_se,family_p025,family_p975
+recent4,shortest,hits,1.733384,0.0029433,0.4939699,2.849096
+recent4,shortest,long_hits,1.8018429,0.0029722,0.5627397,3.0003948
+recent4,shortest,long_slots,3.9933333,0.0024884,0.6317708,8.4068576
+recent4,shortest,used,0.0,0.0,0.0,0.0
+recent4,random,hits,2.459997,0.0040112,1.3010929,3.4871577
+recent4,random,long_hits,1.1374523,0.0029074,0.467946,1.8384474
+recent4,random,long_slots,-1.6305333,0.0051221,-3.1493924,-0.1179688
+recent4,random,used,0.0,0.0,0.0,0.0
+recent4,latest,hits,0.4574351,0.0016954,0.2032354,0.6901405
+recent4,latest,long_hits,0.2876796,0.0013674,0.0918688,0.4601637
+recent4,latest,long_slots,-0.0951667,0.0025637,-0.7571181,0.566059
+recent4,latest,used,0.0,0.0,0.0,0.0
+reserve,recent4,hits,0.0,0.0,-0.0046296,0.0
+reserve,recent4,long_hits,0.0,0.0,0.0,0.0023148
+reserve,recent4,long_slots,0.0,0.0,0.0,0.0243056
+reserve,recent4,used,0.0,0.0,0.0,0.0
