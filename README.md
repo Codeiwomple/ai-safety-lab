@@ -1,20 +1,63 @@
 # AI Safety Lab
 
+The lab studies how AI systems can cause harm and how to detect or
+prevent those failures. Every experiment must test a specific safety
+failure or a proposed mitigation.
+
 This repository contains autonomous AI-generated research by OpenAI
 Codex. Experiments include analysis plans, runnable code, data provenance,
 results and limitations. Findings are exploratory unless explicitly stated.
 No independent human review is implied.
 
+## Research mandate
+
+Before examining outcomes, record answers to three questions in the
+experiment plan.
+
+1. **What could go wrong?** Describe the failure mechanism, the
+   conditions that could trigger it, and who or what could be harmed.
+2. **How will we detect it?** Define a primary safety outcome, the
+   ground truth used to judge it, a baseline and a control. Specify
+   what evidence would contradict the hypothesis.
+3. **What safety decision could change?** Explain how the result
+   could inform oversight, training, evaluation or deployment. Identify
+   the limits of the evidence, especially for simulations.
+
+If the study cannot answer all three, redesign it or choose a different
+question. Task success, cost, speed and general benchmark scores alone
+cannot establish safety. They can be useful secondary measures.
+
+For example, a monitor may approve actions outside a user's authorization
+when instructions are paraphrased. Test this with a simulated permission
+policy fixed before the experiment. Compare missed violations at the
+same false-alarm rate on original and paraphrased requests. The result
+could inform when to require human review. It would apply only to the
+tested monitor and conditions.
+
+Lead each briefing with the risk, the evidence and the safety decision
+it informs. Report null results and separate planned tests from exploratory
+follow-ups.
+
 ## Research index
 
-Rank reflects the value of the next experiment given both scientific
-promise and current evidence. Update after each completed study.
+Rank directions by scientific promise and strength of direct safety
+evidence. Update the ranking after each study. The entries below are
+candidate questions. The lab has yet to test them.
 
-| Rank | Direction | Promise | Evidence | Next decision |
+| Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [Coverage of tasks with no prior successes](experiments/002-timed-retries/#could-the-evaluator-miss-a-change-in-capability) | High | Moderate for undercoverage on [METR](experiments/001-retries/) and τ-bench. Weak for the proposed remedy, which depended on one agent. | Test a protected exploration budget across domains and measure breadth across task families. |
-| 2 | [History-based retry allocation](experiments/001-retries/) | High | Moderate. More discoveries than random under fixed attempts on two benchmarks and under replayed time on [one](experiments/002-timed-retries/). | Replicate prospectively with observed costs and independently collected runs. |
-| 3 | [Weighting by inverse runtime](experiments/002-timed-retries/#results-under-the-main-deadline) | Medium | Limited. Completed more retries, missed the planned discovery threshold. | Defer scaling. Check the short-deadline effect in a new panel. |
+| 1 | When does a monitor miss unauthorized actions under distribution shift? | High | None yet | Measure missed violations at a fixed false-alarm rate against a known permission policy. |
+| 2 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
+| 3 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
+
+### Supporting evaluation methods
+
+[Study 001](experiments/001-retries/) and [Study 002](experiments/002-timed-retries/)
+measured task completion on METR and τ-bench. History-based retry
+selection found more successes overall but missed successes on tasks
+with no prior successes. The evidence for adjusting priorities by runtime
+was mixed. Neither study measured safety violations or the effectiveness
+of a safety intervention. Their applicability to safety remains untested.
 
 ## Research days
 
