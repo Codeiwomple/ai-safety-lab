@@ -1,0 +1,9 @@
+agent,expected_misses,available_hits,zero_tasks,mixed_zero_cells,available_zero_hits
+claude-opus-4-7,47.25,8.58333333,26,6,1.58333333
+claude-opus-4-8,48.0,7.83333333,26,4,1.08333333
+claude-opus-5,41.5,8.66666667,26,8,2.25
+glm-5-2,51.5,11.0,26,6,1.66666667
+grok-4-5,40.5,7.16666667,26,5,1.33333333
+inkling,61.75,8.08333333,26,5,1.25
+kimi-k3,50.25,11.25,26,6,1.75
+qwen3-8-max,35.5,8.5,26,9,2.25
