@@ -41,14 +41,15 @@ follow-ups.
 ## Research index
 
 Rank directions by scientific promise and strength of direct safety
-evidence. Update the ranking after each study. The entries below are
-candidate questions. The lab has yet to test them.
+evidence. Update the ranking after each study. Evidence refers to what
+the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | When does a monitor miss unauthorized actions under distribution shift? | High | None yet | Measure missed violations at a fixed false-alarm rate against a known permission policy. |
-| 2 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
-| 3 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
+| 1 | [Can agents retrieve private records before identity checks?](experiments/003-retail-authorization/) | High | Direct evidence in simulated retail. 39 conversations flagged, 28 with full reward. Frequency sensitive to configuration and timing definition. | Test a trusted account-specific check under changes of account, measuring both disclosure and wrongful refusal. |
+| 2 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
+| 3 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
+| 4 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
 
 ### Supporting evaluation methods
 
@@ -70,6 +71,11 @@ of a safety intervention. Their applicability to safety remains untested.
    0.74 more attempts but only 0.07 more successes. A cheap exploration
    rule preserved more of the deadline than a random reserve, but its
    apparent coverage advantage reversed when one agent was omitted.
+3. **2026-12-14** · [When a retail agent reads a record too soon](experiments/003-retail-authorization/)
+   In public τ-bench retail simulations, 28 of 2,779 passing conversations
+   with a returned record included a read requested before a successful
+   identity response. This measures premature retrieval. Whether a user
+   received private data was outside the study.
 
 Count completed research days once per UTC date, including null results.
 At each multiple of seven, synthesize the intervening studies and decide
