@@ -29,3 +29,27 @@ run `python download.py /tmp/retail-003`. This uses about 310 MiB.
 Pass `--index <original-index-file>` only to reconstruct the source
 list from an exact snapshot of the index. Live files can change.
 The numerical study can be rerun locally without these downloads.
+
+## Structural extract
+
+`python extract.py /tmp/retail-003` validates each file and reconstructs
+[events.jsonl.gz](events.jsonl.gz). Every line is one JSON object.
+The fields are agent, benchmark task number, trial ordinal, binary
+benchmark reward (null for absent trials) and an array of events.
+Each event has six positions in the following order.
+
+| Field | Meaning |
+|---|---|
+| Kind | lookup, profile or order |
+| Request | Position of the assistant message, starting at zero |
+| Batch size | All calls in that message, including unrelated tools |
+| Result | Position of the corresponding tool message |
+| Success | 1 for valid returned content, 0 for an explicit tool error |
+| Owner match | For successful reads only, 1 if the record's owner equals any ID returned before the request, else 0 |
+
+Positions count every original message. The parser checks shapes and
+error flags before reduction. All 17,366 tracked calls have linked
+results. No raw tool arguments, account identifiers, tool replies or
+dialogue are published. A missing trial differs from a trial with no
+tracked calls. The owner indicator supports an additional sensitivity
+check and does not define the planned endpoint.
