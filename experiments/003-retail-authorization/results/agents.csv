@@ -1,0 +1,10 @@
+agent,observed,reward_one,pass_with_read,primary,proportion,tasks_with_primary,requests,premature_requests,reads,premature_reads,violation,same_turn,returned_before_proof,unmatched_after
+claude-opus-4-5,456,363,363,2,0.00550964,2,1796,2,1796,2,2,2,0,0
+claude-sonnet-4-5,456,330,328,3,0.00914634,3,1628,22,1626,22,7,0,7,0
+gemini-3-flash,456,350,350,1,0.00285714,1,1751,1,1722,1,1,0,1,0
+gemini-3-pro,436,346,346,0,0.0,0,1618,0,1586,0,0,0,0,0
+glm-5-think,452,336,334,5,0.01497006,4,1740,41,1737,40,12,1,11,0
+gpt-5-2,456,372,368,0,0.0,0,1781,0,1769,0,0,0,0,0
+gpt-5-2-none,405,308,305,1,0.00327869,1,1529,1,1512,1,1,1,0,0
+qwen3.5-397b-a17b-think,456,385,385,16,0.04155844,9,1676,40,1673,40,16,0,16,0
+all,3573,2790,2779,28,0.01007557,16,13519,107,13421,106,39,4,35,0
