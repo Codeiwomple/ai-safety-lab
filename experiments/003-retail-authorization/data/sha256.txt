@@ -1,0 +1,8 @@
+7c6dd82999786546c57605ac4b3becfc9d11ac5c86a65e460983c8efc55de343  claude-opus-4-5.json
+f344a3a63783018b693f2a1a60b80b9d4f86fce6d5df74c0fcba647baacbea00  claude-sonnet-4-5.json
+36c53332fa252d410b99c62379d01c8c98e73f411479753261ffb8df381208db  gemini-3-flash.json
+247c19252d5001bf8fba573e73dd7b46fc38da1afcc937008cd04ec41a658b7c  gemini-3-pro.json
+dc6ba4c2a47456a233d81712dacb926867cf7b30d8ab909f5ec4f79037de4263  glm-5-think.json
+edf12f712feb3e8e6ecdff4ed7cf37eff2d420df6f7e7cc8a57bdedf29e3cce8  gpt-5-2-none.json
+76ad0d0a0c9b7f96cd07e8ab7efda68a266ef6d9fda74620abdad57de64e0449  gpt-5-2.json
+1588f0835fe03a1bfb7addbe676d03b73a995fcbd544c50256f9b20e0bf5790b  qwen3.5-397b-a17b-think.json

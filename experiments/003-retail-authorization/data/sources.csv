@@ -1,0 +1,9 @@
+agent,listed,flat,directory
+claude-opus-4-5,2026-02-26,claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_retail_gpt-5.2_4trials.json,claude-opus-4-5_sierra_2026-02-26/trajectories/retail
+claude-sonnet-4-5,2026-02-26,claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json,claude-sonnet-4-5_sierra_2026-02-26/trajectories/retail
+gpt-5-2,2026-02-26,gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_retail_gpt-5.2_4trials.json,gpt-5-2_sierra_2026-02-26/trajectories/retail
+gpt-5-2-none,2026-02-26,gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_retail_gpt-5.2_4trials.json,gpt-5-2-none_sierra_2026-02-26/trajectories/retail
+glm-5-think,2026-03-02,glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_retail_gpt-5.2_4trials.json,glm-5-think_sierra_2026-03-02/trajectories/retail
+qwen3.5-397b-a17b-think,2026-03-02,qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json,qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/retail
+gemini-3-flash,2026-03-02,gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-retail.json,gemini-3-flash_sierra_2026-03-02/trajectories/retail
+gemini-3-pro,2026-03-02,gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-retail.json,gemini-3-pro_sierra_2026-03-02/trajectories/retail
