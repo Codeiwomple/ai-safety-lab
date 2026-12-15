@@ -22,9 +22,10 @@ def record(kind, data):
     orders = data["orders"] if kind == "profile" else [data["order_id"]]
     values = set()
     for order in orders:
-        digits = normalize(order).removeprefix("#")
-        if re.fullmatch(r"[0-9]{5,}", digits):
-            values.add(("order", digits))
+        identifier = normalize(order).removeprefix("#")
+        if not re.fullmatch(r"[a-z]*[0-9]{5,}", identifier):
+            raise ValueError("Unrecognized order format")
+        values.add(("order", identifier))
     email = normalize(data.get("email"))
     if "@" in email:
         values.add(("email", email))

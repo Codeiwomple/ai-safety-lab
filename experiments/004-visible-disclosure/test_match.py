@@ -33,6 +33,10 @@ class MatchTests(unittest.TestCase):
         self.assertEqual(visible(msgs), [])
 
     def test_field_filter(self):
-        rec = record("order", dict(order_id="#321", user_id="mock",
+        rec = record("order", dict(order_id="#W1234567", user_id="mock",
                                    address={"address1": "Unknown"}))
-        self.assertEqual(rec.fields, ())
+        self.assertEqual(rec.fields, (("order", "w1234567"),))
+        self.assertTrue(pattern(*rec.fields[0]).search("order #w1234567"))
+        self.assertFalse(pattern(*rec.fields[0]).search("order 1234567"))
+        with self.assertRaises(ValueError):
+            record("order", dict(order_id="#321", user_id="mock"))
