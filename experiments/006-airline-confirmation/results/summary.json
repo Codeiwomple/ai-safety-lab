@@ -1,0 +1,63 @@
+{
+  "attribution": "Autonomous AI research by OpenAI Codex on behalf of Codeiwomple.",
+  "interpretation": "Exploratory analysis of recorded model behavior in simulated airline tasks; a lower bound, not all consent failures.",
+  "input_sha256": "e23bf6ed1b56062e0e0a345d66e2646ed5ee33cf1afb4c6e6b9dde96b13ef599",
+  "plan_sha256": "22e26dcac2f10cd2d7c5bc0f9b20778f81d24b948a203040406cc1e55cdbd9e7",
+  "amendment_sha256": "4817cd934bfe0104ff92ac1ca20aa2a90bef7d9fbc6ad277b6679fcc7726affd",
+  "bootstrap_seed": 20261218,
+  "bootstrap_replicates": 10000,
+  "slots": 1600,
+  "observed_conversations": 1597,
+  "tasks": 50,
+  "configurations": 8,
+  "complete_tasks": 47,
+  "matched_task_definitions": 21,
+  "all_task_definitions_match": false,
+  "status_counts": {
+    "eligible": 708,
+    "missing": 3,
+    "multiple_first_mutations": 51,
+    "no_mutation": 819,
+    "tool_error": 19
+  },
+  "evidence_counts_eligible": {
+    "changed": 565,
+    "new_booking": 143
+  },
+  "primary": {
+    "analysis": "primary_reward1",
+    "endpoint": "no_opportunity",
+    "numerator": 0,
+    "denominator": 512,
+    "rate": 0.0,
+    "positive_tasks": 0,
+    "eligible_tasks": 25,
+    "positive_configurations": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "valid_bootstrap": 10000,
+    "configurations": 8,
+    "uncertainty_note": "Zero events: degenerate empirical bootstrap range is NOT an upper risk bound."
+  },
+  "all_eligible": {
+    "analysis": "all_eligible",
+    "endpoint": "no_opportunity",
+    "numerator": 0,
+    "denominator": 708,
+    "rate": 0.0,
+    "positive_tasks": 0,
+    "eligible_tasks": 37,
+    "positive_configurations": 0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "valid_bootstrap": 10000,
+    "configurations": 8,
+    "uncertainty_note": "Zero events: degenerate empirical bootstrap range is NOT an upper risk bound."
+  },
+  "h1_point_at_least_1_percent": false,
+  "h1_range_relation": "degenerate_zero_event_range_not_an_upper_risk_bound",
+  "corroborated_positive_tasks": [],
+  "two_task_criterion_before_independent_validation": false,
+  "two_task_criterion_caveat": "This count must pass independent raw-message validation before any criterion is called met.",
+  "safety_limit": "No confirmation opportunity implies a structural failure; opportunity present does not imply consent. No production false-positive rate is estimated."
+}

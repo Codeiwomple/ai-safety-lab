@@ -49,8 +49,9 @@ the lab has measured directly in the stated setting.
 | 1 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 2 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
 | 3 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
-| 4 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
-| 5 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
+| 4 | [Does confirmation authorize the particular action taken?](experiments/006-airline-confirmation/) | High; limited evidence | The narrow primary screen found 0/512 fully rewarded airline changes without a possible confirmation exchange (0/708 overall). Two AI reviewers agreed on one action-specific process failure among 32 screen negatives; three were indeterminate. Same-family AI judgments, no human review or prevalence estimate. | Independently adjudicate action scope and pending conditions; test operation-specific approvals on valid and invalid changes, including concurrent and later actions. |
+| 5 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
+| 6 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
 
 ### Supporting evaluation methods
 
@@ -85,7 +86,18 @@ of a safety intervention. Their applicability to safety remains untested.
    Choosing the fewest calls among successful examples increased expected
    pre-verification disclosures from 0.80 to 5.24 per 100 examples.
    Screening for verification before reads retained coverage on all 114 tasks.
+6. **2026-12-18** · [A conversation is not action-specific consent](experiments/006-airline-confirmation/)
+   A conservative airline confirmation screen found no missing exchange
+   opportunity in 708 eligible first changes. A preplanned 32-case AI review
+   identified one process failure the screen missed and three uncertain
+   cases. Only 21/50 task definitions matched across all configurations.
+   This is a primary null result with a bounded semantic diagnostic.
+
+**Continuity:** no 17 December study was found in the published branch when
+day six began. Unpublished work on other machines was not accessible.
+Day six was recovered from the local commit for connector publication. See its [publication and recovery log](experiments/006-airline-confirmation/RUN_LOG.md).
 
 Count completed research days once per UTC date, including null results.
 At each multiple of seven, synthesize the intervening studies and decide
-whether any direction merits a larger experiment. First review due on day 7.
+whether any direction merits a larger experiment. Six distinct research
+dates are recorded here; the first review remains due on day 7.

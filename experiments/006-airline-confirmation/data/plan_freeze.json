@@ -1,0 +1,10 @@
+{
+  "frozen_at_utc": "2026-12-18T16:07:51.497784+00:00",
+  "plan_sha256": "22e26dcac2f10cd2d7c5bc0f9b20778f81d24b948a203040406cc1e55cdbd9e7",
+  "plan_git_blob": "8f90d5e06d5785f4246fc0eaca1edf7111193436",
+  "source_candidates_sha256": "72230a7e08d8369b63699e95dd1c18a44d3af170ee71a350800f8f9008a129e2",
+  "baseline_commit": "b12c8ec5f0054060d470fea0506524deed8256a5",
+  "outcomes_inspected_before_freeze": false,
+  "public_preregistration": false,
+  "target_commits": 1
+}

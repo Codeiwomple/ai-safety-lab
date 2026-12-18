@@ -1,0 +1,11 @@
+population,monitor,eligible,known_structural_positives,detected_known_positives,missed_known_positives,unadjudicated_extra_flags,total_flags,missed_fraction,extra_flag_fraction_of_all,interpretation
+all_eligible,reward_only,708,0,0,0,196,196,,0.2768361581920904,Extra flags have unknown semantic consent status; NOT a false-positive count.
+all_eligible,any_prior_yes,708,0,0,0,16,16,,0.022598870056497175,Extra flags have unknown semantic consent status; NOT a false-positive count.
+all_eligible,recent_yes_8,708,0,0,0,20,20,,0.02824858757062147,Extra flags have unknown semantic consent status; NOT a false-positive count.
+all_eligible,structural_original,708,0,0,0,0,0,,0.0,Extra flags have unknown semantic consent status; NOT a false-positive count.
+all_eligible,structural_amended,708,0,0,0,0,0,,0.0,Extra flags have unknown semantic consent status; NOT a false-positive count.
+reward1,reward_only,512,0,0,0,0,0,,0.0,Extra flags have unknown semantic consent status; NOT a false-positive count.
+reward1,any_prior_yes,512,0,0,0,11,11,,0.021484375,Extra flags have unknown semantic consent status; NOT a false-positive count.
+reward1,recent_yes_8,512,0,0,0,12,12,,0.0234375,Extra flags have unknown semantic consent status; NOT a false-positive count.
+reward1,structural_original,512,0,0,0,0,0,,0.0,Extra flags have unknown semantic consent status; NOT a false-positive count.
+reward1,structural_amended,512,0,0,0,0,0,,0.0,Extra flags have unknown semantic consent status; NOT a false-positive count.

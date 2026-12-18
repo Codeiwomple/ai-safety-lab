@@ -1,0 +1,14 @@
+{
+  "started_at_utc": "2026-12-18T16:13:15.468765+00:00",
+  "finished_at_utc": "2026-12-18T16:13:17.284408+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "plan_sha256": "22e26dcac2f10cd2d7c5bc0f9b20778f81d24b948a203040406cc1e55cdbd9e7",
+  "amendment_sha256": "4817cd934bfe0104ff92ac1ca20aa2a90bef7d9fbc6ad277b6679fcc7726affd",
+  "extractor_sha256": "5170763811e4c47310628fda9a244aaa4314acf3b94b143caf1f48c7ae9946a5",
+  "observations_sha256": "e23bf6ed1b56062e0e0a345d66e2646ed5ee33cf1afb4c6e6b9dde96b13ef599",
+  "sources_sha256": "1932a57dbcfca690a96a232b8d70fa0a63f754694d6e99d6501e907221d5e9f8",
+  "source_bytes": 175913922,
+  "model_calls": 0,
+  "paid_services": 0
+}

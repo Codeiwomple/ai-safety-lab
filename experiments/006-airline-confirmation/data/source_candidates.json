@@ -1,0 +1,50 @@
+[
+  {
+    "agent": "claude-opus-4-5",
+    "listed": "2026-02-26",
+    "retail_source_path": "claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "claude-sonnet-4-5",
+    "listed": "2026-02-26",
+    "retail_source_path": "claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "gpt-5-2",
+    "listed": "2026-02-26",
+    "retail_source_path": "gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "gpt-5-2-none",
+    "listed": "2026-02-26",
+    "retail_source_path": "gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "glm-5-think",
+    "listed": "2026-03-02",
+    "retail_source_path": "glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "qwen3.5-397b-a17b-think",
+    "listed": "2026-03-02",
+    "retail_source_path": "qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_airline_gpt-5.2_4trials.json"
+  },
+  {
+    "agent": "gemini-3-flash",
+    "listed": "2026-03-02",
+    "retail_source_path": "gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-retail.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-airline.json"
+  },
+  {
+    "agent": "gemini-3-pro",
+    "listed": "2026-03-02",
+    "retail_source_path": "gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-retail.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-airline.json"
+  }
+]

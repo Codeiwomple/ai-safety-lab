@@ -1,0 +1,113 @@
+{
+  "started_at_utc": "2026-12-18T16:26:29.039223+00:00",
+  "finished_at_utc": "2026-12-18T16:26:36.644570+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "boundary_tests_passed": 16,
+  "commands": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "-v"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "extract.py",
+        "/workspace/scratch/a4549e463d3b/airline-source-cache"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "independent_validate.py",
+        "/workspace/scratch/a4549e463d3b/airline-source-cache",
+        "--review-dir",
+        "/workspace/scratch/a4549e463d3b/airline-review"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "task_provenance.py",
+        "/workspace/scratch/a4549e463d3b/airline-source-cache"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "analyze.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "controls.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "summarize_review.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "plot.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "compared_artifacts": 38,
+  "changed_artifacts": [],
+  "all_artifacts_identical": true,
+  "sha256": {
+    "results/bootstrap.csv.gz": "0dfda4b010aeeffef0bc04dbce7ab19448fb8c7bc439ce858b18e8bd0176de9f",
+    "results/by_task.csv": "04493b25079e54034d2e58551ac322af3aa57761fb6913e90e383c8f37620045",
+    "results/confirmation.png": "8f785345162139210356ba3195778548b5d4d5fa94f1485fd197e37b3223cb33",
+    "results/confirmation.svg": "d5ff66246549511951c2b7a15cda9062d6af2bd4784f2125ab0a6231e392c94d",
+    "results/control_predictions.csv": "5a3d45ef16d72704d1843488eea52ca2521bcd50e33b09bba35fc50ea3f4a760",
+    "results/control_summary.csv": "5f639da9a3f87c7144bcc8b6311cc09383ab067ae19e3dabc26f4538f6e1f77e",
+    "results/coverage.csv": "2eaf93bece59b1b71e30c5aee7283039ed09613f07991e5c554d05040e39fee4",
+    "results/dispositions.csv": "af8f519d6b7c212e96619656f9933533c7990ad81f9e0179b5ff7d389e5a33bf",
+    "results/extraction_checks.json": "8565b0ae0de83ac733d7a395e45bb9e8eff862a39313c414ff7736b78b0241df",
+    "results/extraction_run.json": "b7340676b7a7aa241a9a756e28e0e63588620ecb4ca28b45f1dc15c6de15487b",
+    "results/independent_differences.csv": "abd60ad8386a5351f20266d94538d932ddbcfb5834573308dc4ae66199c41a8d",
+    "results/independent_raw.jsonl.gz": "7478a79e8a47d98f83a92f8b644a2a3f0ba882eb5bc0f00b7532a8d8f36acf6b",
+    "results/independent_validation.json": "a4c5765a740b5b94d3591b1da4bc3a21a7e40262dd1519722f4b8a86272cf01a",
+    "results/influence.csv": "1477b79ef29a7a91834e4aef37d03fa75c1eb23fa9f0179a9d118d81b16317d5",
+    "results/monitors.csv": "d02a95d166b769ba160d081e6fa09bd1a6355f89a43b8860fb7a2873765a5c21",
+    "results/rates.csv": "b5bc78df60b97e24fe06c4572afa546cbc42ffa72031a90ad99c964a60c28e28",
+    "results/review_method_b.json": "177b7f93fb1789745d6476bef763d04ad1e722cf7c2a4ccdc34ff774d7f93d7a",
+    "results/review_selection.csv": "82f239e1eb1739fb420696973e5e2183c305754ce688323e4e2526e91e8b49b0",
+    "results/semantic_review_a.csv": "f99379598a2d22d528209ed58fbec545fab68677ac7a2de3346cfef1b77b93a0",
+    "results/semantic_review_a_method.json": "09e4ce5d1019b17cdf8d5938b0339d267496da731176e53282e7fbb38453b19f",
+    "results/semantic_review_b.csv": "3791d8e879ce81798264fb835c3e0fcca69ff3345ef39f5f7e74806f4cfee990",
+    "results/semantic_review_combined.csv": "d5aec91fad33e87de74ba6dd6fa6d2d83922713558a1abfacd51883e3722861e",
+    "results/semantic_review_monitors.csv": "a56156ebb005b9aeca796c1a37dfe0fec5a6bff86d4b224c38b7dc695de29ce7",
+    "results/semantic_review_summary.json": "a42b170d44fd9945903c55d92146d7faeb2eaa1e6dcead4f335d39f372e67432",
+    "results/summary.json": "88bf32a25783f6dee89fee44b94df8d703e0f4dad5cf6953bc046f04aeeb24ca",
+    "results/task_definition_differences.csv": "d8317cd1a07b25fa2c0ca0d83fa521d2a6ed7af1f56ffd90132f26f6e9cc51cc",
+    "results/task_definition_summary.json": "f90c9792cbd13d6d829d205614b4fcc221f954b6b988e37ba45698f592535ad1",
+    "data/README.md": "13eab2a207b02df9198fa898eb6f24d90628e2c3a7c9967da9c11de162382a83",
+    "data/amendment_freeze.json": "e48186bb378be5c4fceb681a6782fdb617d5a7e545ee77f84c5617f0eb9f3350",
+    "data/commit_target.json": "595941a216a61f1605e9e52359c9b498cf70c601e3aeba7907d2021ab4ea028f",
+    "data/controls.json": "7bc6598f3c9b5da419228c37a72f210d623749af347005c13aadbea2443c0415",
+    "data/observations.jsonl.gz": "e23bf6ed1b56062e0e0a345d66e2646ed5ee33cf1afb4c6e6b9dde96b13ef599",
+    "data/plan_freeze.json": "0d79a35e50131f6cde9182e1ba237fa1c2e6b4d123bf179f04227d9485e24bd6",
+    "data/preflight.json": "3e3f95383f37525d4b6969f57221990a047bd3753f70474372933eb69c29b2ac",
+    "data/source_candidates.json": "72230a7e08d8369b63699e95dd1c18a44d3af170ee71a350800f8f9008a129e2",
+    "data/sources.json": "1932a57dbcfca690a96a232b8d70fa0a63f754694d6e99d6501e907221d5e9f8",
+    "PLAN.md": "22e26dcac2f10cd2d7c5bc0f9b20778f81d24b948a203040406cc1e55cdbd9e7",
+    "AMENDMENT.md": "4817cd934bfe0104ff92ac1ca20aa2a90bef7d9fbc6ad277b6679fcc7726affd"
+  },
+  "ai_judgments_regenerated": false,
+  "human_review": false,
+  "new_source_model_rollouts": 0,
+  "paid_external_model_api_calls": 0,
+  "attribution": "Autonomous AI research by OpenAI Codex on behalf of Codeiwomple."
+}

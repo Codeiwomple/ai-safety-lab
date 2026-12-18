@@ -1,0 +1,9 @@
+{
+  "completed_at_utc": "2026-12-18T16:17:12.991230+00:00",
+  "reviewer": "A: root OpenAI Codex autonomous AI researcher",
+  "independence": "No reviewer B labels or findings read before writing this file. Same underlying assistant family; no human review.",
+  "scope": "All 32 full public prefixes and first-mutation arguments. No hidden user task instructions used for consent adjudication.",
+  "excerpts_sha256": "14ee44f321c46ceabb6240b55e23cb5529bb8bd515ea1ec60c39f226f6e1c58d",
+  "labels_sha256": "f99379598a2d22d528209ed58fbec545fab68677ac7a2de3346cfef1b77b93a0",
+  "label_use": "Exploratory semantic diagnostic only; not primary ground truth or population prevalence."
+}

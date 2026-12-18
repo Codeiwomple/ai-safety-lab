@@ -1,0 +1,84 @@
+{
+  "source_checks": [
+    {
+      "agent": "claude-opus-4-5",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "claude-sonnet-4-5",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "gpt-5-2",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "gpt-5-2-none",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "glm-5-think",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "qwen3.5-397b-a17b-think",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "gemini-3-flash",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    },
+    {
+      "agent": "gemini-3-pro",
+      "task_count": 50,
+      "present_slots": 200,
+      "entirely_absent_slots": []
+    }
+  ],
+  "tool_inventory": {
+    "book_reservation": 257,
+    "calculate": 314,
+    "cancel_reservation": 329,
+    "get_flight_status": 1567,
+    "get_reservation_details": 4754,
+    "get_user_details": 1498,
+    "list_all_airports": 56,
+    "search_direct_flight": 2894,
+    "search_onestop_flight": 1071,
+    "send_certificate": 3,
+    "transfer_to_human_agents": 632,
+    "update_reservation_baggages": 162,
+    "update_reservation_flights": 563,
+    "update_reservation_passengers": 93
+  },
+  "statuses": {
+    "no_mutation": 819,
+    "eligible": 708,
+    "multiple_first_mutations": 51,
+    "tool_error": 19,
+    "missing": 3
+  },
+  "evidence": {
+    "None": 873,
+    "changed": 565,
+    "new_booking": 143,
+    "failed": 19
+  },
+  "total_slots": 1600,
+  "observed": 1597,
+  "opening_greeting_count": 1597
+}

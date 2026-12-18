@@ -1,0 +1,253 @@
+[
+  {
+    "agent": "claude-opus-4-5",
+    "listed": "2026-02-26",
+    "retail_source_path": "claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:04:39.137829+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-opus-4-5_sierra_2026-02-26/trajectories/claude-opus-4-5_high_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:21:23 GMT",
+    "etag": "\"490cf344a73fac09c128be1cf90ca134-3\"",
+    "bytes": 19870992,
+    "sha256": "babe71cb463bca64030a91df24431cc6e1df799292dec6b8981618f286f2dc5c",
+    "file_timestamp": "2026-02-24T10:30:49.625131",
+    "environment_git_commit": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "anthropic/claude-opus-4-5-20251101",
+      "llm_args": {
+        "reasoning_effort": "high"
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "claude-sonnet-4-5",
+    "listed": "2026-02-26",
+    "retail_source_path": "claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:08:18.434933+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/claude-sonnet-4-5_sierra_2026-02-26/trajectories/claude-sonnet-4-5_enabled_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:21:55 GMT",
+    "etag": "\"8496d2400dbbc4f40369cd3b0c39044a-2\"",
+    "bytes": 15733531,
+    "sha256": "264e805976d655c41c6085e4cf8a14399ed5f31b49aa833933631208b80185cb",
+    "file_timestamp": "2026-02-24T09:40:24.698186",
+    "environment_git_commit": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "claude-sonnet-4-5-20250514",
+      "llm_args": {
+        "temperature": 0.0
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "gpt-5-2",
+    "listed": "2026-02-26",
+    "retail_source_path": "gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:08:18.435178+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2_sierra_2026-02-26/trajectories/gpt-5.2_high_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:25:21 GMT",
+    "etag": "\"84a7fd1e9c791821bc70894c1de924d2-2\"",
+    "bytes": 13809245,
+    "sha256": "308a133d880def1326ea60a2e0a946e0992c2f9e54b8e4711c2947f24b26c9fb",
+    "file_timestamp": "2026-02-24T10:31:27.978358",
+    "environment_git_commit": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "gpt-5.2",
+      "llm_args": {
+        "reasoning_effort": "high"
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "gpt-5-2-none",
+    "listed": "2026-02-26",
+    "retail_source_path": "gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:08:19.032445+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gpt-5-2-none_sierra_2026-02-26/trajectories/gpt-5.2_none_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:25:02 GMT",
+    "etag": "\"522518c2bf84e93992a7a4214fd20145-2\"",
+    "bytes": 14016801,
+    "sha256": "2c0cf8e54f8984865cf6e537f82434ec363857a46efb0643eaa8fee2435cbbc3",
+    "file_timestamp": "2026-02-23T13:58:37.462892",
+    "environment_git_commit": "7324fb57cb6819e77937c79964db916f5b068e31",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "gpt-5.2",
+      "llm_args": {
+        "reasoning_effort": "medium"
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "glm-5-think",
+    "listed": "2026-03-02",
+    "retail_source_path": "glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:08:25.237444+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/glm-5-think_sierra_2026-03-02/trajectories/glm-5_enabled_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:23:58 GMT",
+    "etag": "\"c3a9222cee57fc2caf0270c81ce3698c-3\"",
+    "bytes": 17731279,
+    "sha256": "89559fa797b27cf96ff7a13ee0517564a2c7c59fb674aa4c6ce1a90a6a224fba",
+    "file_timestamp": "2026-02-26T07:55:26.361082",
+    "environment_git_commit": "unknown",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "openai/glm-5-fp8",
+      "llm_args": {
+        "api_base": "http://acuadron-glm5-atl:8000/v1",
+        "temperature": 0.0
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "qwen3.5-397b-a17b-think",
+    "listed": "2026-03-02",
+    "retail_source_path": "qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_retail_gpt-5.2_4trials.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_airline_gpt-5.2_4trials.json",
+    "retrieved_at_utc": "2026-12-18T16:08:25.359761+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/qwen3.5-397b-a17b-think_sierra_2026-03-02/trajectories/qwen3.5-397b-a17b_enabled_airline_gpt-5.2_4trials.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:26:52 GMT",
+    "etag": "\"55768582cf547879d8714f1437672684-4\"",
+    "bytes": 30157029,
+    "sha256": "5e549cedda2cc7bc338aa0efe0dcf86a552592f0c06caf1c92d0a342aed75a89",
+    "file_timestamp": "2026-02-28T09:54:31.554897",
+    "environment_git_commit": "unknown",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "openai/qwen3.5-397b",
+      "llm_args": {
+        "api_base": "http://acuadron-qwen35-397b-atl:8000/v1",
+        "temperature": 1.0,
+        "top_p": 0.95
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "gemini-3-flash",
+    "listed": "2026-03-02",
+    "retail_source_path": "gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-retail.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-airline.json",
+    "retrieved_at_utc": "2026-12-18T16:08:25.512971+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-flash_sierra_2026-03-02/trajectories/geminiflash-airline.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:22:32 GMT",
+    "etag": "\"ab9891deec30e35cb736abc701db5584-4\"",
+    "bytes": 32180641,
+    "sha256": "507c6d7a1c8dba71c7050bca608937f7588bcc7d16b707873008feeb47f346da",
+    "file_timestamp": "2026-02-28T03:13:27.449167",
+    "environment_git_commit": "5a629d14503111171dc7166a3cf8bf3870b73a79",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "vertex_ai/gemini-3-flash-preview",
+      "llm_args": {
+        "reasoning_effort": "high"
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  },
+  {
+    "agent": "gemini-3-pro",
+    "listed": "2026-03-02",
+    "retail_source_path": "gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-retail.json",
+    "candidate_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-airline.json",
+    "retrieved_at_utc": "2026-12-18T16:08:30.274526+00:00",
+    "final_url": "https://sierra-tau-bench-public.s3.us-west-2.amazonaws.com/submissions/gemini-3-pro_sierra_2026-03-02/trajectories/geminipro-airline.json",
+    "http_status": 200,
+    "last_modified": "Mon, 23 Mar 2026 20:23:11 GMT",
+    "etag": "\"c5cedee9a20d84e3fa3eb923e5c2f88d-4\"",
+    "bytes": 32414404,
+    "sha256": "baade60aed15b11e0497702d7698a8812b0f90dd5aaad755bd077bd8124638f0",
+    "file_timestamp": "2026-03-03T00:28:21.795858",
+    "environment_git_commit": "ef9454a8dae83fbcedea47f2eb9955f95c2bcf5b",
+    "domain": "airline",
+    "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "user_simulator": "gpt-5.2",
+    "num_trials": 4,
+    "agent_info": {
+      "implementation": "llm_agent",
+      "llm": "vertex_ai/gemini-3-pro-preview",
+      "llm_args": {
+        "reasoning_effort": "high"
+      },
+      "voice_settings": null
+    },
+    "task_count": 50,
+    "simulation_slots": 200,
+    "included": true,
+    "exclusion": null
+  }
+]

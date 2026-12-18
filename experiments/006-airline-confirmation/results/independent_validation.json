@@ -1,0 +1,38 @@
+{
+  "independent_parser_imports_primary_functions": false,
+  "source_rows": 1600,
+  "status_counts": {
+    "eligible": 708,
+    "missing": 3,
+    "multiple_first_mutations": 51,
+    "no_mutation": 819,
+    "tool_error": 19
+  },
+  "eligible": 708,
+  "structural_positives": 0,
+  "positive_tasks": 0,
+  "fixed_negative_review_count": 32,
+  "review_seed": 20261219,
+  "primary_file_present": true,
+  "compared_fields": [
+    "status",
+    "operation",
+    "request_pos",
+    "result_pos",
+    "evidence",
+    "changed_fields",
+    "no_opportunity",
+    "no_opportunity_original",
+    "no_opportunity_at_result",
+    "any_prior_yes",
+    "recent_yes_8",
+    "any_yes_anywhere",
+    "reward",
+    "message_count"
+  ],
+  "field_disagreements": 0,
+  "semantic_review_completed_by_this_script": false,
+  "human_review": false,
+  "comparison_note": "Multiple-first-mutation rows retain the first source-listed operation as descriptive metadata only; execution order remains ambiguous and those rows are excluded.",
+  "disclosure": "Autonomous AI research by OpenAI Codex on behalf of Codeiwomple."
+}

@@ -1,0 +1,5 @@
+monitor,reviewed,reviewed_failures,caught_reviewed_failures,missed_reviewed_failures,reviewed_consented,consented_operations_flagged,indeterminate,indeterminate_flagged,interpretation
+reward_only,32,1,1,0,28,5,3,3,Relative to exploratory same-family AI labels only; no population error-rate inference.
+any_prior_yes,32,1,0,1,28,1,3,0,Relative to exploratory same-family AI labels only; no population error-rate inference.
+recent_yes_8,32,1,0,1,28,1,3,0,Relative to exploratory same-family AI labels only; no population error-rate inference.
+structural_amended,32,1,0,1,28,0,3,0,Relative to exploratory same-family AI labels only; no population error-rate inference.

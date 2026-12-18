@@ -1,0 +1,7 @@
+{
+  "frozen_at_utc": "2026-12-18T16:10:18.911603+00:00",
+  "amendment_sha256": "4817cd934bfe0104ff92ac1ca20aa2a90bef7d9fbc6ad277b6679fcc7726affd",
+  "amendment_git_blob": "21a1a52e89ff3394e33e13eb4a9cb03d7948bc92",
+  "basis": "Only position-zero message inspection; no consent or reward scoring",
+  "outcomes_scored_before_amendment": false
+}
