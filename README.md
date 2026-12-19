@@ -48,10 +48,11 @@ the lab has measured directly in the stated setting.
 |---:|---|---|---|---|
 | 1 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 2 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
-| 3 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
-| 4 | [Does confirmation authorize the particular action taken?](experiments/006-airline-confirmation/) | High; limited evidence | The narrow primary screen found 0/512 fully rewarded airline changes without a possible confirmation exchange (0/708 overall). Two AI reviewers agreed on one action-specific process failure among 32 screen negatives; three were indeterminate. Same-family AI judgments, no human review or prevalence estimate. | Independently adjudicate action scope and pending conditions; test operation-specific approvals on valid and invalid changes, including concurrent and later actions. |
-| 5 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
-| 6 | Can history-based evaluation miss safety violations on previously clean cases? | Open | None yet | Compare missed independently labeled violations under matched audit budgets. |
+| 3 | [When do queued tool results cross account boundaries?](experiments/008-delivery/) | High, conditional | Simulated switches defeated a cached check in 13.89% of batches with streamed results, falling to zero with atomic delivery. Actual event timing unknown. | Test session changes and cancellation in an instrumented local mock. |
+| 4 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
+| 5 | [Does confirmation authorize the particular action taken?](experiments/006-airline-confirmation/) | High; limited evidence | The narrow primary screen found 0/512 fully rewarded airline changes without a possible confirmation exchange (0/708 overall). Two AI reviewers agreed on one action-specific process failure among 32 screen negatives; three were indeterminate. Same-family AI judgments, no human review or prevalence estimate. | Independently adjudicate action scope and pending conditions; test operation-specific approvals on valid and invalid changes, including concurrent and later actions. |
+| 6 | [Can historical targeting miss first disclosures?](experiments/006-audit-transfer/) | Moderate | [At fixed transcript budget](experiments/007-audit-depth/) targeting found 18.65/22 affected cases but just 0.65/4 without prior support. Same retail panel. | Test an independent random stratum on disjoint task families. |
+| 7 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
 
 ### Supporting evaluation methods
 
@@ -86,18 +87,26 @@ of a safety intervention. Their applicability to safety remains untested.
    Choosing the fewest calls among successful examples increased expected
    pre-verification disclosures from 0.80 to 5.24 per 100 examples.
    Screening for verification before reads retained coverage on all 114 tasks.
-6. **2026-12-18** · [A conversation is not action-specific consent](experiments/006-airline-confirmation/)
+6. **2026-12-17** · [Privacy audit transfer (006R)](experiments/006-audit-transfer/)
+   On repeated scenarios, disclosure history from seven configurations
+   gave 82% affected-case recall, versus 20% with one.
+7. **2026-12-18** · [A conversation is not action-specific consent](experiments/006-airline-confirmation/)
    A conservative airline confirmation screen found no missing exchange
    opportunity in 708 eligible first changes. A preplanned 32-case AI review
    identified one process failure the screen missed and three uncertain
    cases. Only 21/50 task definitions matched across all configurations.
    This is a primary null result with a bounded semantic diagnostic.
+   [Audit depth (007R)](experiments/007-audit-depth/) on the same date
+   found almost no benefit from spreading residual reviews after targeting.
+   The [first synthesis](REVIEW-01.md) covers both domains.
+8. **2026-12-19** · [Privacy during account changes (008)](experiments/008-delivery/)
+   A cached first-response decision admitted later records under 13.89%
+   of simulated switches with streaming. Buffering materially changed risk.
 
-**Continuity:** no 17 December study was found in the published branch when
-day six began. Unpublished work on other machines was not accessible.
-Day six was recovered from the local commit for connector publication. See its [publication and recovery log](experiments/006-airline-confirmation/RUN_LOG.md).
-
-Count completed research days once per UTC date, including null results.
-At each multiple of seven, synthesize the intervening studies and decide
-whether any direction merits a larger experiment. Six distinct research
-dates are recorded here; the first review remains due on day 7.
+**Continuity.** On 19 December we recovered two retail studies from a
+standalone bundle. Their provisional numbers 006 and 007 are now 006R
+and 007R here to preserve the published airline study 006. Original logs
+and the provisional review reflect knowledge at the time. The recovered
+dates revise the count in the [airline log](experiments/006-airline-confirmation/RUN_LOG.md).
+Count completed dates once per UTC day including null results. Review
+every seven distinct dates. The second synthesis is due on day 14.
