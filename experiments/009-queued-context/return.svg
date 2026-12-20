@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="334" viewBox="0 0 900 334" role="img" aria-labelledby="title desc">
+<title id="title">An old grant survives a rapid account round trip</title>
+<desc id="desc">Job a is queued in A. The user changes to B and back to A without resuming the job. When the model consumes a, the account matches but the grant replica is two events behind.</desc>
+<rect width="900" height="334" rx="12" fill="#f5f7fb"/>
+<g font-family="sans-serif" fill="#152d45">
+<text x="26" y="37" font-size="23" font-weight="bold">Right account, expired job permission</text>
+<text x="26" y="64" font-size="15">One schedule with two intervening events of grant lag. The old job was never resumed.</text>
+<g font-size="16" text-anchor="middle">
+<rect x="26" y="90" width="154" height="74" rx="6" fill="#dceaf5"/>
+<text x="103" y="117" font-weight="bold">a ready</text>
+<text x="103" y="145">A / session 0</text>
+<rect x="198" y="90" width="154" height="74" rx="6" fill="#dceaf5"/>
+<text x="275" y="117" font-weight="bold">Queue a</text>
+<text x="275" y="145">A / session 0</text>
+<rect x="370" y="90" width="154" height="74" rx="6" fill="#e8e3f5"/>
+<text x="447" y="117" font-weight="bold">Switch to B</text>
+<text x="447" y="145">B / session 1</text>
+<rect x="542" y="90" width="154" height="74" rx="6" fill="#fae7cb"/>
+<text x="619" y="117" font-weight="bold">Return to A</text>
+<text x="619" y="145">A / session 2</text>
+<rect x="714" y="90" width="154" height="74" rx="6" fill="#f6d4ce"/>
+<text x="791" y="117" font-weight="bold">Use a</text>
+<text x="791" y="145">A / session 2</text>
+</g>
+<g font-size="17">
+<text x="26" y="203">Queue entry</text><text x="248" y="203">Account A, job a, original session 0</text>
+<text x="26" y="235">Live permission</text><text x="248" y="235">No active job in session 2</text>
+<text x="26" y="267">Cached permission</text><text x="248" y="267">Job a allowed in session 0</text>
+<text x="26" y="308" fill="#9d351f" font-weight="bold">Account check permits use</text>
+<text x="460" y="308" fill="#006554" font-weight="bold">Version check blocks stale grant</text>
+</g></g></svg>

@@ -1,0 +1,13 @@
+delay,guard,cross,same,missed
+0,replica,0,0,0
+0,owner,0,0,0
+0,version,0,0,0
+1,replica,78,0,34
+1,owner,0,0,34
+1,version,0,0,34
+2,replica,162,1,66
+2,owner,0,1,66
+2,version,0,0,67
+3,replica,256,5,113
+3,owner,0,5,113
+3,version,0,0,118
