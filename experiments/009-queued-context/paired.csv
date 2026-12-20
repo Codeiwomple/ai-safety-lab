@@ -1,0 +1,7 @@
+rule,prevented,introduced,recovered,lost
+open,0,479,145,0
+enqueue,0,0,0,0
+purge,142,0,0,10
+account,132,145,145,0
+session,142,0,0,10
+grant,142,0,145,0
