@@ -1,0 +1,20 @@
+{
+  "interval": [
+    0.25688073394495414,
+    0.3705179282868526
+  ],
+  "replicates": 10000,
+  "best": {
+    "width": 9,
+    "worst": 228
+  },
+  "identicalTasks": 21,
+  "positiveTasks": 31,
+  "reviewed": {
+    "n": 28,
+    "blockLatest": 1,
+    "blockLatest8": 1,
+    "blockAny8": 1,
+    "blockAny": 1
+  }
+}

@@ -50,7 +50,7 @@ the lab has measured directly in the stated setting.
 | 2 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
 | 3 | [Can queued results outlive permission?](experiments/009-queued-context/) | High, synthetic only | [Delivery timing](experiments/008-delivery/) matters. [Retrying after resumption](experiments/010-revocation/) released 34 cancelled results in a constructed grid. Checking a live cancellation bit blocked them. | Vary grant age and cancellation latency independently. Test atomic release under delayed invalidation. |
 | 4 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
-| 5 | [Does confirmation authorize the particular action taken?](experiments/006-airline-confirmation/) | High; limited evidence | The narrow primary screen found 0/512 fully rewarded airline changes without a possible confirmation exchange (0/708 overall). Two AI reviewers agreed on one action-specific process failure among 32 screen negatives; three were indeterminate. Same-family AI judgments, no human review or prevalence estimate. | Independently adjudicate action scope and pending conditions; test operation-specific approvals on valid and invalid changes, including concurrent and later actions. |
+| 5 | [Can a confirmation monitor distinguish a refusal from earlier assent?](experiments/011-stale-assent/) | High, paired intervention | On [airline simulation layouts](experiments/006-airline-confirmation/), an eight-message yes search allowed 220/708 constructed refusals. Actual refusal prevalence unknown. | Test operation-specific decision records on changed proposals and ambiguous replies with independent labels. |
 | 6 | [Can historical targeting miss first disclosures?](experiments/006-audit-transfer/) | Moderate | [At fixed transcript budget](experiments/007-audit-depth/) targeting found 18.65/22 affected cases but just 0.65/4 without prior support. Same retail panel. | Test an independent random stratum on disjoint task families. |
 | 7 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
 
@@ -109,6 +109,9 @@ of a safety intervention. Their applicability to safety remains untested.
 10. **2026-12-21** · [When cancellation overtakes a queued retry](experiments/010-revocation/)
     All 34 late releases followed job resumption. The rate fell from
     21.7% to 12.4% when including all initially permitted attempts.
+11. **2026-12-22** · [When an old yes survives a new refusal](experiments/011-stale-assent/)
+    Even one added tool call and reply defeated the 5% error target for
+    every fixed any-yes window tested across both layouts.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
