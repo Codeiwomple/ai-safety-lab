@@ -1,0 +1,17 @@
+{
+  "same_message": {
+    "success": 11,
+    "error": 0,
+    "different_address_same_items": 11
+  },
+  "after_receipt": {
+    "success": 19,
+    "error": 0,
+    "different_address_same_items": 19
+  },
+  "pending": {
+    "success": 0,
+    "error": 0,
+    "different_address_same_items": 0
+  }
+}

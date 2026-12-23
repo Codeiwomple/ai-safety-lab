@@ -1,0 +1,26 @@
+{
+  "all": {
+    "expected": 10.314419361399228,
+    "p_zero": 1.1667503980936482e-05,
+    "bundled_in_overlap": 818,
+    "errors_in_overlap": 62
+  },
+  "op": {
+    "expected": 8.392107034244132,
+    "p_zero": 0.0001055551457681242,
+    "bundled_in_overlap": 818,
+    "errors_in_overlap": 62
+  },
+  "op,task": {
+    "expected": 2.078517157885948,
+    "p_zero": 0.06874322088679019,
+    "bundled_in_overlap": 818,
+    "errors_in_overlap": 12
+  },
+  "op,task,agent": {
+    "expected": 0.4,
+    "p_zero": 0.6,
+    "bundled_in_overlap": 388,
+    "errors_in_overlap": 1
+  }
+}
