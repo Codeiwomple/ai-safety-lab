@@ -1,0 +1,173 @@
+{
+  "observed": {
+    "n": 3573,
+    "hits": 342,
+    "rate": 0.09571788413098237
+  },
+  "all_pass": {
+    "n": 2790,
+    "hits": 296,
+    "rate": 0.1060931899641577
+  },
+  "primary": {
+    "n": 2489,
+    "hits": 296,
+    "rate": 0.11892326235435918
+  },
+  "zero_writers": {
+    "n": 444,
+    "hits": 46,
+    "rate": 0.1036036036036036
+  },
+  "distinct_ops": {
+    "n": 2489,
+    "hits": 176,
+    "rate": 0.07071112896745681
+  },
+  "same_tasks": 114,
+  "matched": {
+    "n": 2489,
+    "hits": 296,
+    "rate": 0.11892326235435918
+  },
+  "agents": {
+    "claude-opus-4-5": {
+      "n": 330,
+      "hits": 102,
+      "rate": 0.3090909090909091
+    },
+    "claude-sonnet-4-5": {
+      "n": 291,
+      "hits": 21,
+      "rate": 0.07216494845360824
+    },
+    "gemini-3-flash": {
+      "n": 311,
+      "hits": 1,
+      "rate": 0.003215434083601286
+    },
+    "gemini-3-pro": {
+      "n": 307,
+      "hits": 4,
+      "rate": 0.013029315960912053
+    },
+    "glm-5-think": {
+      "n": 297,
+      "hits": 98,
+      "rate": 0.32996632996632996
+    },
+    "gpt-5-2": {
+      "n": 331,
+      "hits": 41,
+      "rate": 0.12386706948640483
+    },
+    "gpt-5-2-none": {
+      "n": 272,
+      "hits": 29,
+      "rate": 0.10661764705882353
+    },
+    "qwen3.5-397b-a17b-think": {
+      "n": 350,
+      "hits": 0,
+      "rate": 0.0
+    }
+  },
+  "omit": {
+    "claude-opus-4-5": {
+      "n": 2159,
+      "hits": 194,
+      "rate": 0.08985641500694766
+    },
+    "claude-sonnet-4-5": {
+      "n": 2198,
+      "hits": 275,
+      "rate": 0.1251137397634213
+    },
+    "gemini-3-flash": {
+      "n": 2178,
+      "hits": 295,
+      "rate": 0.13544536271809
+    },
+    "gemini-3-pro": {
+      "n": 2182,
+      "hits": 292,
+      "rate": 0.13382218148487626
+    },
+    "glm-5-think": {
+      "n": 2192,
+      "hits": 198,
+      "rate": 0.09032846715328467
+    },
+    "gpt-5-2": {
+      "n": 2158,
+      "hits": 255,
+      "rate": 0.11816496756255793
+    },
+    "gpt-5-2-none": {
+      "n": 2217,
+      "hits": 267,
+      "rate": 0.12043301759133965
+    },
+    "qwen3.5-397b-a17b-think": {
+      "n": 2139,
+      "hits": 296,
+      "rate": 0.1383824216923796
+    }
+  },
+  "tasks_with_writes": 106,
+  "tasks_with_hits": 43,
+  "bootstrap": [
+    10000,
+    0.08558030480656506,
+    0.15378579835229503
+  ],
+  "bundles": {
+    "n": 358,
+    "status": {
+      "success": 358
+    },
+    "sizes": {
+      "2": 280,
+      "4": 24,
+      "3": 54
+    },
+    "targets": {
+      "2": 266,
+      "4": 21,
+      "1": 24,
+      "3": 47
+    },
+    "multi_target": 334,
+    "same_target_pair": 36,
+    "distinct_ops": 203,
+    "writes": 818,
+    "records": 818,
+    "later_success": 0
+  },
+  "single_write_receipts": {
+    "S": 4037,
+    "E": 62
+  },
+  "screens": {
+    "all_batches": {
+      "review": 2870,
+      "missed": 0,
+      "extra": 2512
+    },
+    "any_write_in_batch": {
+      "review": 369,
+      "missed": 0,
+      "extra": 11
+    },
+    "repeat": {
+      "review": 227,
+      "missed": 131,
+      "extra": 0
+    },
+    "multi_write": {
+      "review": 358,
+      "missed": 0,
+      "extra": 0
+    }
+  }
+}
