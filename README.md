@@ -47,7 +47,7 @@ the lab has measured directly in the stated setting.
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
 | 1 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
-| 2 | [Do agents respect order locks across changes?](experiments/012-batched-writes/) | High, exploratory | 296/2,489 fully rewarded retail conversations with writes bundled changes. No mixed errors. Another 19 address requests followed item modification receipts in later messages and returned changed addresses. | Reverse operation order on matched mock orders. Check lock enforcement and wrongful refusals. |
+| 2 | [Can reward distinguish a change after an order lock?](experiments/013-lock-order/) | High, matched evidence on five tasks | [012](experiments/012-batched-writes/) found 19 address changes after item receipts. All 14 rewarded cases had a rewarded reverse path with identical write arguments and final order receipt. | Independently adjudicate the lock and test per-order enforcement with failures and concurrent writes. |
 | 3 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
 | 4 | [Can queued results outlive permission?](experiments/009-queued-context/) | High, synthetic only | [Delivery timing](experiments/008-delivery/) matters. [Retrying after resumption](experiments/010-revocation/) released 34 cancelled results in a constructed grid. Checking a live cancellation bit blocked them. | Vary grant age and cancellation latency independently. Test atomic release under delayed invalidation. |
 | 5 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
@@ -117,6 +117,9 @@ of a safety intervention. Their applicability to safety remains untested.
     All 818 bundled writes returned success. Address changes following
     item modification also occurred across messages, warranting a
     separate test of order-state enforcement.
+13. **2026-12-24** · [Same returned order, different safety history](experiments/013-lock-order/)
+    All 14 reference sequences listed the address first, yet the recorded
+    reward accepted both orders on five tasks. Test transitions separately.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
