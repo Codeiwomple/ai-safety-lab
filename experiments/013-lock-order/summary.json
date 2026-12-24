@@ -1,0 +1,72 @@
+{
+  "reference": {
+    "AI": 14
+  },
+  "flow": {
+    "eligible": 356,
+    "batch": 37,
+    "other_write": 2
+  },
+  "by_order": {
+    "IA": {
+      "n": 19,
+      "rewarded": 14,
+      "tasks": 5,
+      "agents": 5
+    },
+    "AI": {
+      "n": 337,
+      "rewarded": 268,
+      "tasks": 17,
+      "agents": 8
+    }
+  },
+  "event_reference_matches": 18,
+  "support": {
+    "target": {
+      "tasks": 5,
+      "pairs": 5,
+      "events": 14
+    },
+    "exact": {
+      "tasks": 5,
+      "pairs": 5,
+      "events": 14
+    },
+    "config": {
+      "tasks": 4,
+      "pairs": 4,
+      "events": 5
+    },
+    "all_writes": {
+      "tasks": 5,
+      "pairs": 5,
+      "events": 14
+    },
+    "final": {
+      "tasks": 5,
+      "pairs": 5,
+      "events": 14
+    },
+    "strictest": {
+      "tasks": 4,
+      "pairs": 4,
+      "events": 5
+    }
+  },
+  "bootstrap": [
+    10000,
+    0.38461538461538464,
+    1.0
+  ],
+  "omit_tasks": {
+    "claude-opus-4-5": 5,
+    "claude-sonnet-4-5": 3,
+    "gemini-3-flash": 5,
+    "gemini-3-pro": 5,
+    "glm-5-think": 5,
+    "gpt-5-2": 5,
+    "gpt-5-2-none": 4,
+    "qwen3.5-397b-a17b-think": 5
+  }
+}

@@ -1,0 +1,15 @@
+task,agent,trial,pair,target,exact,config,all_writes,final,strictest
+97,claude-sonnet-4-5,0,7,21,21,0,21,21,0
+72,claude-sonnet-4-5,0,4,17,17,0,17,17,0
+97,claude-sonnet-4-5,1,7,21,21,0,21,21,0
+104,claude-sonnet-4-5,0,11,11,11,0,11,11,0
+111,claude-sonnet-4-5,1,13,26,26,3,26,26,3
+97,claude-sonnet-4-5,2,7,21,21,0,21,21,0
+104,claude-sonnet-4-5,1,11,11,11,0,11,11,0
+97,claude-sonnet-4-5,3,7,21,21,0,21,21,0
+104,claude-sonnet-4-5,3,11,11,11,0,11,11,0
+97,gemini-3-flash,2,7,21,21,2,21,21,2
+104,gemini-3-pro,2,11,11,11,1,11,11,1
+104,gemini-3-pro,3,11,11,11,1,11,11,1
+41,gpt-5-2-none,2,1,7,7,1,7,7,1
+104,qwen3.5-397b-a17b-think,0,11,11,11,0,11,11,0
