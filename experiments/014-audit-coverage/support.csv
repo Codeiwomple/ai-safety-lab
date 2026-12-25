@@ -1,0 +1,9 @@
+agent,n,any,D,B,L,unseen_D,unseen_B,unseen_L
+claude-opus-4-5,456,121,0,121,0,0,6,0
+claude-sonnet-4-5,456,42,7,25,10,1,0,2
+gemini-3-flash,456,3,0,1,2,0,0,0
+gemini-3-pro,436,8,0,4,4,0,0,0
+glm-5-think,452,123,11,112,0,2,2,0
+gpt-5-2,456,49,0,49,0,0,0,0
+gpt-5-2-none,405,31,0,30,2,0,0,0
+qwen3.5-397b-a17b-think,456,15,14,0,1,1,0,0
