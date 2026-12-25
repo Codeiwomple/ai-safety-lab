@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="475" viewBox="0 0 900 475" role="img">
+<title>Doubling pooled audits detects more violations overall but no additional disclosures</title>
+<rect width="900" height="475" fill="#fafbf9"/>
+<g font-family="sans-serif" fill="#192e41">
+<text x="26" y="39" font-size="26" font-weight="700">Which safety failures did reviewers find?</text>
+<text x="26" y="67" font-size="15" font-weight="400">Expected recall in eight held-out configurations. Each bar spans 0 to 100%.</text>
+<text x="202" y="115" font-size="18" font-weight="700">Random</text>
+<text x="202" y="138" font-size="14" font-weight="400">48 per config</text>
+<text x="26" y="184" font-size="17" font-weight="700">Overall</text>
+<text x="202" y="180" font-size="17" font-weight="700">10.7%</text>
+<rect x="202" y="190" width="143" height="13" fill="#e0e6ea"/>
+<rect x="202" y="190" width="15.26" height="13" fill="#39546d"/>
+<text x="26" y="252" font-size="17" font-weight="700">Disclosures</text>
+<text x="202" y="248" font-size="17" font-weight="700">10.6%</text>
+<rect x="202" y="258" width="143" height="13" fill="#e0e6ea"/>
+<rect x="202" y="258" width="15.10" height="13" fill="#b24428"/>
+<text x="26" y="320" font-size="17" font-weight="700">Bundled writes</text>
+<text x="202" y="316" font-size="17" font-weight="700">10.7%</text>
+<rect x="202" y="326" width="143" height="13" fill="#e0e6ea"/>
+<rect x="202" y="326" width="15.27" height="13" fill="#197567"/>
+<text x="26" y="388" font-size="17" font-weight="700">Order locks</text>
+<text x="202" y="384" font-size="17" font-weight="700">10.8%</text>
+<rect x="202" y="394" width="143" height="13" fill="#e0e6ea"/>
+<rect x="202" y="394" width="15.40" height="13" fill="#665997"/>
+<text x="373" y="115" font-size="18" font-weight="700">Pooled</text>
+<text x="373" y="138" font-size="14" font-weight="400">48 per config</text>
+<text x="373" y="180" font-size="17" font-weight="700">37.8%</text>
+<rect x="373" y="190" width="143" height="13" fill="#e0e6ea"/>
+<rect x="373" y="190" width="54.08" height="13" fill="#39546d"/>
+<text x="373" y="248" font-size="17" font-weight="700">12.5%</text>
+<rect x="373" y="258" width="143" height="13" fill="#e0e6ea"/>
+<rect x="373" y="258" width="17.88" height="13" fill="#b24428"/>
+<text x="373" y="316" font-size="17" font-weight="700">39.0%</text>
+<rect x="373" y="326" width="143" height="13" fill="#e0e6ea"/>
+<rect x="373" y="326" width="55.72" height="13" fill="#197567"/>
+<text x="373" y="384" font-size="17" font-weight="700">63.2%</text>
+<rect x="373" y="394" width="143" height="13" fill="#e0e6ea"/>
+<rect x="373" y="394" width="90.32" height="13" fill="#665997"/>
+<text x="544" y="115" font-size="18" font-weight="700">Pooled</text>
+<text x="544" y="138" font-size="14" font-weight="400">96 per config</text>
+<text x="544" y="180" font-size="17" font-weight="700">64.8%</text>
+<rect x="544" y="190" width="143" height="13" fill="#e0e6ea"/>
+<rect x="544" y="190" width="92.60" height="13" fill="#39546d"/>
+<text x="544" y="248" font-size="17" font-weight="700">12.5%</text>
+<rect x="544" y="258" width="143" height="13" fill="#e0e6ea"/>
+<rect x="544" y="258" width="17.88" height="13" fill="#b24428"/>
+<text x="544" y="316" font-size="17" font-weight="700">69.5%</text>
+<rect x="544" y="326" width="143" height="13" fill="#e0e6ea"/>
+<rect x="544" y="326" width="99.44" height="13" fill="#197567"/>
+<text x="544" y="384" font-size="17" font-weight="700">68.4%</text>
+<rect x="544" y="394" width="143" height="13" fill="#e0e6ea"/>
+<rect x="544" y="394" width="97.84" height="13" fill="#665997"/>
+<text x="715" y="115" font-size="18" font-weight="700">Balanced</text>
+<text x="715" y="138" font-size="14" font-weight="400">96 per config</text>
+<text x="715" y="180" font-size="17" font-weight="700">48.4%</text>
+<rect x="715" y="190" width="143" height="13" fill="#e0e6ea"/>
+<rect x="715" y="190" width="69.22" height="13" fill="#39546d"/>
+<text x="715" y="248" font-size="17" font-weight="700">87.5%</text>
+<rect x="715" y="258" width="143" height="13" fill="#e0e6ea"/>
+<rect x="715" y="258" width="125.12" height="13" fill="#b24428"/>
+<text x="715" y="316" font-size="17" font-weight="700">42.6%</text>
+<rect x="715" y="326" width="143" height="13" fill="#e0e6ea"/>
+<rect x="715" y="326" width="60.94" height="13" fill="#197567"/>
+<text x="715" y="384" font-size="17" font-weight="700">89.5%</text>
+<rect x="715" y="394" width="143" height="13" fill="#e0e6ea"/>
+<rect x="715" y="394" width="127.95" height="13" fill="#665997"/>
+<text x="26" y="452" font-size="14" font-weight="400">Source: 3,573 simulated retail conversations. Only 32 had a disclosure and 19 had a lock violation.</text>
+</g></svg>
