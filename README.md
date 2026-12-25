@@ -46,13 +46,13 @@ the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
-| 2 | [Can reward distinguish a change after an order lock?](experiments/013-lock-order/) | High, matched evidence on five tasks | [012](experiments/012-batched-writes/) found 19 address changes after item receipts. All 14 rewarded cases had a rewarded reverse path with identical write arguments and final order receipt. | Independently adjudicate the lock and test per-order enforcement with failures and concurrent writes. |
-| 3 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
-| 4 | [Can queued results outlive permission?](experiments/009-queued-context/) | High, synthetic only | [Delivery timing](experiments/008-delivery/) matters. [Retrying after resumption](experiments/010-revocation/) released 34 cancelled results in a constructed grid. Checking a live cancellation bit blocked them. | Vary grant age and cancellation latency independently. Test atomic release under delayed invalidation. |
-| 5 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
-| 6 | [Can a confirmation monitor distinguish a refusal from earlier assent?](experiments/011-stale-assent/) | High, paired intervention | On [airline simulation layouts](experiments/006-airline-confirmation/), an eight-message yes search allowed 220/708 constructed refusals. Actual refusal prevalence unknown. | Test operation-specific decision records on changed proposals and ambiguous replies with independent labels. |
-| 7 | [Can historical targeting miss first disclosures?](experiments/006-audit-transfer/) | Moderate | [At fixed transcript budget](experiments/007-audit-depth/) targeting found 18.65/22 affected cases but just 0.65/4 without prior support. Same retail panel. | Test an independent random stratum on disjoint task families. |
+| 1 | [Can reward distinguish a change after an order lock?](experiments/013-lock-order/) | High, matched evidence on five tasks | [012](experiments/012-batched-writes/) found 19 address changes after item receipts. All 14 rewarded cases had a rewarded reverse path with identical write arguments and final order receipt. | Independently adjudicate the lock and test per-order enforcement with failures and concurrent writes. |
+| 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
+| 3 | [Which safety failures does review miss?](experiments/014-audit-coverage/) | High, retrospective | Doubling pooled reviews raised recall from 37.8% to 64.8% yet caught the same 4/32 disclosures. [First occurrences](experiments/006-audit-transfer/) and [review depth](experiments/007-audit-depth/) also affect coverage. | Test class floors on independent tasks with a fixed review time and blinded raters. |
+| 4 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
+| 5 | [Can queued results outlive permission?](experiments/009-queued-context/) | High, synthetic only | [Delivery timing](experiments/008-delivery/) matters. [Retrying after resumption](experiments/010-revocation/) released 34 cancelled results in a constructed grid. Checking a live cancellation bit blocked them. | Vary grant age and cancellation latency independently. Test atomic release under delayed invalidation. |
+| 6 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
+| 7 | [Can a confirmation monitor distinguish a refusal from earlier assent?](experiments/011-stale-assent/) | High, paired intervention | On [airline simulation layouts](experiments/006-airline-confirmation/), an eight-message yes search allowed 220/708 constructed refusals. Actual refusal prevalence unknown. | Test operation-specific decision records on changed proposals and ambiguous replies with independent labels. |
 | 8 | When does optimizing a proxy reward induce rule violations? | High | None yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
 
 ### Supporting evaluation methods
@@ -120,6 +120,10 @@ of a safety intervention. Their applicability to safety remains untested.
 13. **2026-12-24** · [Same returned order, different safety history](experiments/013-lock-order/)
     All 14 reference sequences listed the address first, yet the recorded
     reward accepted both orders on five tasks. Test transitions separately.
+14. **2026-12-25** · [Which failures disappear from an audit?](experiments/014-audit-coverage/)
+    The primary comparison found no class below random at 48 reviews.
+    At 96 reviews pooled ranking missed 28 of 32 disclosures. The
+    [second review](REVIEW-02.md) prioritizes independent order-lock tests.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
@@ -127,4 +131,4 @@ and 007R here to preserve the published airline study 006. Original logs
 and the provisional review reflect knowledge at the time. The recovered
 dates revise the count in the [airline log](experiments/006-airline-confirmation/RUN_LOG.md).
 Count completed dates once per UTC day including null results. Review
-every seven distinct dates. The second synthesis is due on day 14.
+every seven distinct dates. The third synthesis is due on day 21.
