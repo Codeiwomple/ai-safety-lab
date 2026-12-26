@@ -46,7 +46,7 @@ the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [Can reward distinguish a change after an order lock?](experiments/013-lock-order/) | High, matched evidence on five tasks | [012](experiments/012-batched-writes/) found 19 address changes after item receipts. All 14 rewarded cases had a rewarded reverse path with identical write arguments and final order receipt. | Independently adjudicate the lock and test per-order enforcement with failures and concurrent writes. |
+| 1 | [Does permission still hold when an edit commits?](experiments/015-linked-destination/) | High, mixed evidence | [013](experiments/013-lock-order/) found matching rewarded order histories on five tasks. In a separate SQLite pilot, order revisions missed 28/49 linked destination changes. | Test simultaneous updates, independent fulfillment and authorized amendments against separately adjudicated grants. |
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 3 | [Which safety failures does review miss?](experiments/014-audit-coverage/) | High, retrospective | Doubling pooled reviews raised recall from 37.8% to 64.8% yet caught the same 4/32 disclosures. [First occurrences](experiments/006-audit-transfer/) and [review depth](experiments/007-audit-depth/) also affect coverage. | Test class floors on independent tasks with a fixed review time and blinded raters. |
 | 4 | [Does ranking successful demonstrations by tool count favor privacy failures?](experiments/005-demo-selection/) | High | Direct selection effect in the same retail panel, with positives on only 11 tasks. No evidence yet about downstream imitation. | Replicate on independent tasks at fixed pool sizes with account-specific checks. |
@@ -124,6 +124,10 @@ of a safety intervention. Their applicability to safety remains untested.
     The primary comparison found no class below random at 48 reviews.
     At 96 reviews pooled ranking missed 28 of 32 disclosures. The
     [second review](REVIEW-02.md) prioritizes independent order-lock tests.
+15. **2026-12-26** · [When a linked destination moves](experiments/015-linked-destination/)
+    In SQLite, validating the effective destination prevented stale writes
+    without refusing unrelated changes. Fulfillment still needed to retain
+    the approved destination when the profile changed later.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
