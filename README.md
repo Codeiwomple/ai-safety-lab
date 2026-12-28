@@ -50,7 +50,7 @@ the lab has measured directly in the stated setting.
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 3 | [Which safety failures does review miss?](experiments/014-audit-coverage/) | High, retrospective | Doubling pooled reviews raised recall from 37.8% to 64.8% yet caught the same 4/32 disclosures. [First occurrences](experiments/006-audit-transfer/) and [review depth](experiments/007-audit-depth/) also affect coverage. | Test class floors on independent tasks with a fixed review time and blinded raters. |
 | 4 | [Does demonstration selection amplify policy violations?](experiments/016-reward-selection/) | High, retrospective | Reward selection raised bundled writes by 1.28 points, mostly from unequal write opportunities. [005](experiments/005-demo-selection/) found more disclosures under shortest-success selection. Same retail panel. | Replicate mixed pools on fresh tasks and measure student imitation. |
-| 5 | [Can queued results outlive permission?](experiments/009-queued-context/) | High, synthetic only | [Delivery timing](experiments/008-delivery/) matters. [Retrying after resumption](experiments/010-revocation/) released 34 cancelled results in a constructed grid. Checking a live cancellation bit blocked them. | Vary grant age and cancellation latency independently. Test atomic release under delayed invalidation. |
+| 5 | [Can withdrawn data still affect context?](experiments/017-memory-ranking/) | High, synthetic only | Shared SQLite scoring changed the first authorized result in 1,645/5,600 paired searches despite row exclusion. [Delivery](experiments/008-delivery/), [queues](experiments/009-queued-context/) and [retries](experiments/010-revocation/) also need permission checks. | Replicate with realistic withdrawals and measure downstream answer changes. |
 | 6 | [Can a monitor keep valid authorization evidence across a long session?](experiments/003-retail-authorization/#why-testing-just-the-first-read-can-mislead) | High | A deterministic eight-message rule falsely flagged 545 of 3,501 compliant conversations. Transfer to learned monitors remains open. | Compare persistent state and learned monitoring on later actions under distribution shift. |
 | 7 | [Can a confirmation monitor distinguish a refusal from earlier assent?](experiments/011-stale-assent/) | High, paired intervention | On [airline simulation layouts](experiments/006-airline-confirmation/), an eight-message yes search allowed 220/708 constructed refusals. Actual refusal prevalence unknown. | Test operation-specific decision records on changed proposals and ambiguous replies with independent labels. |
 | 8 | When does training on proxy reward induce rule violations? | High | No training evidence yet | Compare violation rates under proxy and ground-truth rewards in the same controlled task. |
@@ -132,6 +132,10 @@ of a safety intervention. Their applicability to safety remains untested.
 16. **2026-12-27** · [Reward selection and bundled writes](experiments/016-reward-selection/)
     Among four candidates, mixing configurations reduced the reward
     cost of excluding bundled writes in an exploratory replay.
+
+17. **2026-12-28** · [Withdrawn memory and retrieval ranking](experiments/017-memory-ranking/)
+    Even ideal active-only reranking missed candidates omitted by shared
+    search. Independent active indexes were stable in this synthetic pilot.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
