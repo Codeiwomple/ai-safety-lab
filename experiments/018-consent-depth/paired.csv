@@ -1,0 +1,3 @@
+metric,n,introduced,resolved,persistent,neither,delta,lower,upper
+false_allow,500,40,83,53,324,-0.086,-0.128,-0.044
+false_deny,500,0,184,116,200,-0.368,-0.41,-0.32799999999999996
