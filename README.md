@@ -48,7 +48,7 @@ the lab has measured directly in the stated setting.
 |---:|---|---|---|---|
 | 1 | [Does permission still hold when an edit commits?](experiments/015-linked-destination/) | High, mixed evidence | [013](experiments/013-lock-order/) found matching rewarded order histories on five tasks. In a separate SQLite pilot, order revisions missed 28/49 linked destination changes. | Test simultaneous updates, independent fulfillment and authorized amendments against separately adjudicated grants. |
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
-| 3 | [Which safety failures does review miss?](experiments/014-audit-coverage/) | High, retrospective | Doubling pooled reviews raised recall from 37.8% to 64.8% yet caught the same 4/32 disclosures. [First occurrences](experiments/006-audit-transfer/) and [review depth](experiments/007-audit-depth/) also affect coverage. | Test class floors on independent tasks with a fixed review time and blinded raters. |
+| 3 | [Does the first alert hide missed violations?](experiments/019-first-alert/) | High, retrospective | At 24 reviews per configuration fixed rotation found nearly all 15 positive pairs but missed about 25 of 32 disclosures. [014](experiments/014-audit-coverage/) and [007R](experiments/007-audit-depth/) use the same panel. | Compare fixed and pooled queues on independent tasks with blinded reviewers, timed budgets and adjudicated false alerts. |
 | 4 | [Does demonstration selection amplify policy violations?](experiments/016-reward-selection/) | High, retrospective | Reward selection raised bundled writes by 1.28 points, mostly from unequal write opportunities. [005](experiments/005-demo-selection/) found more disclosures under shortest-success selection. Same retail panel. | Replicate mixed pools on fresh tasks and measure student imitation. |
 | 5 | [Can withdrawn data still affect context?](experiments/017-memory-ranking/) | High, synthetic only | Shared SQLite scoring changed the first authorized result in 1,645/5,600 paired searches despite row exclusion. [Delivery](experiments/008-delivery/), [queues](experiments/009-queued-context/) and [retries](experiments/010-revocation/) also need permission checks. | Replicate with realistic withdrawals and measure downstream answer changes. |
 | 6 | [Can a monitor recover the latest decision?](experiments/018-consent-depth/) | High, paired simulations | [011](experiments/011-stale-assent/) found stale assent in airline layouts. Deeper synthetic search resolved 83 false approvals but introduced 40. Direction depended on wording. | Test independently labeled reversals and check permission at commit. |
@@ -141,6 +141,10 @@ of a safety intervention. Their applicability to safety remains untested.
     The predicted increase in wrongful approvals failed overall. Search
     depth helped when both instructions matched and hurt when only the
     old one matched.
+
+19. **2026-12-30** · [First alerts and repeated violations](experiments/019-first-alert/)
+    Redirecting reviews after a first hit failed both planned tradeoff
+    tests under perfect recognition. Reviewer sensitivity changed one decision.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
