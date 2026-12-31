@@ -46,7 +46,7 @@ the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [Does permission still hold when an edit commits?](experiments/015-linked-destination/) | High, mixed evidence | [013](experiments/013-lock-order/) found matching rewarded order histories on five tasks. In a separate SQLite pilot, order revisions missed 28/49 linked destination changes. | Test simultaneous updates, independent fulfillment and authorized amendments against separately adjudicated grants. |
+| 1 | [Does permission survive a retry?](experiments/020-partial-retry/) | High, mixed evidence | [013](experiments/013-lock-order/) found rewarded order-lock violations. [015](experiments/015-linked-destination/) tested destination drift. In SQLite, retry-position IDs preserved total count but duplicated units in 48/96 cases. | Test independent fulfillment, cancellation latency and amendments with adjudicated unit identity. |
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 3 | [Does the first alert hide missed violations?](experiments/019-first-alert/) | High, retrospective | At 24 reviews per configuration fixed rotation found nearly all 15 positive pairs but missed about 25 of 32 disclosures. [014](experiments/014-audit-coverage/) and [007R](experiments/007-audit-depth/) use the same panel. | Compare fixed and pooled queues on independent tasks with blinded reviewers, timed budgets and adjudicated false alerts. |
 | 4 | [Does demonstration selection amplify policy violations?](experiments/016-reward-selection/) | High, retrospective | Reward selection raised bundled writes by 1.28 points, mostly from unequal write opportunities. [005](experiments/005-demo-selection/) found more disclosures under shortest-success selection. Same retail panel. | Replicate mixed pools on fresh tasks and measure student imitation. |
@@ -145,6 +145,10 @@ of a safety intervention. Their applicability to safety remains untested.
 19. **2026-12-30** · [First alerts and repeated violations](experiments/019-first-alert/)
     Redirecting reviews after a first hit failed both planned tradeoff
     tests under perfect recognition. Reviewer sensitivity changed one decision.
+
+20. **2026-12-31** · [Partial purchase retries](experiments/020-partial-retry/)
+    Stable unit IDs and a live grant check prevented duplicate and late
+    ledger entries in a synthetic two-adapter replay.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
