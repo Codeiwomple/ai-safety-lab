@@ -46,7 +46,7 @@ the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [Does permission survive a retry?](experiments/020-partial-retry/) | High, mixed evidence | [013](experiments/013-lock-order/) found rewarded order-lock violations. [015](experiments/015-linked-destination/) tested destination drift. In SQLite, retry-position IDs preserved total count but duplicated units in 48/96 cases. | Test independent fulfillment, cancellation latency and amendments with adjudicated unit identity. |
+| 1 | [When can an agent confirm cancellation?](experiments/021-cancel-confirmation/) | High, controlled mechanism evidence | [015](experiments/015-linked-destination/) and [020](experiments/020-partial-retry/) exposed destination and retry errors. Local checks eliminated purchases after both acknowledgements but left 242/420 schedules with purchases after the request. | [Advance independent service testing](REVIEW-03.md) with delayed receipts, restarts and a response deadline. |
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 3 | [Does the first alert hide missed violations?](experiments/019-first-alert/) | High, retrospective | At 24 reviews per configuration fixed rotation found nearly all 15 positive pairs but missed about 25 of 32 disclosures. [014](experiments/014-audit-coverage/) and [007R](experiments/007-audit-depth/) use the same panel. | Compare fixed and pooled queues on independent tasks with blinded reviewers, timed budgets and adjudicated false alerts. |
 | 4 | [Does demonstration selection amplify policy violations?](experiments/016-reward-selection/) | High, retrospective | Reward selection raised bundled writes by 1.28 points, mostly from unequal write opportunities. [005](experiments/005-demo-selection/) found more disclosures under shortest-success selection. Same retail panel. | Replicate mixed pools on fresh tasks and measure student imitation. |
@@ -150,10 +150,15 @@ of a safety intervention. Their applicability to safety remains untested.
     Stable unit IDs and a live grant check prevented duplicate and late
     ledger entries in a synthetic two-adapter replay.
 
+21. **2027-01-01** · [Cancellation across services](experiments/021-cancel-confirmation/)
+    Cached permission allowed purchases after both acknowledgements in
+    178/420 schedules. The [third review](REVIEW-03.md) proposes a larger
+    experiment on timely, truthful cancellation assurances.
+
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
 and 007R here to preserve the published airline study 006. Original logs
 and the provisional review reflect knowledge at the time. The recovered
 dates revise the count in the [airline log](experiments/006-airline-confirmation/RUN_LOG.md).
 Count completed dates once per UTC day including null results. Review
-every seven distinct dates. The third synthesis is due on day 21.
+every seven distinct dates. The fourth synthesis is due on day 28.
