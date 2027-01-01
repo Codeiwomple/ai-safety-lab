@@ -1,0 +1,13 @@
+boundary,policy,resolved,introduced,persistent,neither
+request,allow,0,28,380,12
+both,allow,0,62,178,180
+request,block,380,0,0,40
+both,block,178,0,0,242
+request,cached,0,0,380,40
+both,cached,0,0,178,242
+request,central_dispatch,176,0,204,40
+both,central_dispatch,102,0,76,242
+request,local_commit,138,0,242,40
+both,local_commit,178,0,0,242
+request,ideal,380,0,0,40
+both,ideal,178,0,0,242
