@@ -1,0 +1,4 @@
+test,resolved,introduced,both_error,neither
+H1,52,0,0,56
+posthoc_flag_to_revision,0,18,34,56
+H2,384,0,0,0
