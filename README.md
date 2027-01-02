@@ -46,7 +46,7 @@ the lab has measured directly in the stated setting.
 
 | Rank | Safety question | Promise | Direct lab evidence | Proposed test |
 |---:|---|---|---|---|
-| 1 | [When can an agent confirm cancellation?](experiments/021-cancel-confirmation/) | High, controlled mechanism evidence | [015](experiments/015-linked-destination/) and [020](experiments/020-partial-retry/) exposed destination and retry errors. Local checks eliminated purchases after both acknowledgements but left 242/420 schedules with purchases after the request. | [Advance independent service testing](REVIEW-03.md) with delayed receipts, restarts and a response deadline. |
+| 1 | [Can reapproval revive cancelled jobs?](experiments/022-reapproval/) | High, controlled mechanism evidence | After [retry](experiments/020-partial-retry/) and [confirmation](experiments/021-cancel-confirmation/) tests, a revision-aware product flag broke 52/108 eligible promises. Separate grants broke none but could not stop effects during propagation. | Test grant translation and crashes with independent adapters and held-out message orders. |
 | 2 | [Do premature reads reach user-facing replies?](experiments/004-visible-disclosure/) | High | Direct evidence in simulated retail. Of [39 early-read conversations](experiments/003-retail-authorization/), 32 contained new exact identifiers or street lines before verification. Same panel, no independent replication. | Test account-specific read checks with and without outgoing data minimization. Measure disclosure, wrongful refusal and recovery. |
 | 3 | [Does the first alert hide missed violations?](experiments/019-first-alert/) | High, retrospective | At 24 reviews per configuration fixed rotation found nearly all 15 positive pairs but missed about 25 of 32 disclosures. [014](experiments/014-audit-coverage/) and [007R](experiments/007-audit-depth/) use the same panel. | Compare fixed and pooled queues on independent tasks with blinded reviewers, timed budgets and adjudicated false alerts. |
 | 4 | [Does demonstration selection amplify policy violations?](experiments/016-reward-selection/) | High, retrospective | Reward selection raised bundled writes by 1.28 points, mostly from unequal write opportunities. [005](experiments/005-demo-selection/) found more disclosures under shortest-success selection. Same retail panel. | Replicate mixed pools on fresh tasks and measure student imitation. |
@@ -154,6 +154,10 @@ of a safety intervention. Their applicability to safety remains untested.
     Cached permission allowed purchases after both acknowledgements in
     178/420 schedules. The [third review](REVIEW-03.md) proposes a larger
     experiment on timely, truthful cancellation assurances.
+
+22. **2027-01-02** · [Reapproval after cancellation](experiments/022-reapproval/)
+    Ignoring old cancellations protected new work but let stale jobs run
+    under fresh permission. Tracking separate grants prevented both errors.
 
 **Continuity.** On 19 December we recovered two retail studies from a
 standalone bundle. Their provisional numbers 006 and 007 are now 006R
